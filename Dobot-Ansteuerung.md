@@ -1,9 +1,9 @@
-### Offizielle Software
+# Offizielle Software
 
 Der Dobot kann unter Windows mit der Dobot Link Software verwendet werden.
 Diese installiert auch automatisch die benötigten USB Treiber.
 
-### Python mit Dll
+# Python mit Dll
 
 Um den Dobot aber unabhängig von dieser Software nutzen zu können muss eine Dobot Dll eingebunden werden.
 Dafür gibt es je nach Betriebsystem unterschiedliche Wege:
